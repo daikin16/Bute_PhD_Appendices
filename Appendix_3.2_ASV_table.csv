@@ -1,0 +1,77 @@
+#OTU ID,MiddleLakeA,MiddleLakeB,MiddleLakeC,MiddleLakeD,CivicDamA,CivicDamB,CivicDamC,CivicDamD,WaainekA,WaainekB,WaainekC,WaainekD,taxonomy
+17cba2b623500cba9744c85b3ad1ea0c,44994,29038,48342,39076,35948,54082,37914,33976,28495,31669,34084,36885,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rickettsiales; f__Rickettsiaceae; g__Rickettsia; s__
+8abff11ed28529f5064d848f98f046b2,4577,1652,1819,4559,398,1998,4279,5905,3318,4004,1105,12899,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rickettsiales; f__Anaplasmataceae; g__Wolbachia; s__
+83ab50ac7c2396b46812905e1711abba,3190,1812,3589,3959,3862,5182,3032,2460,2040,3887,4043,4950,d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Cytophagales; f__Amoebophilaceae; g__Candidatus_Cardinium; s__
+f63f67df1608a1c466ea824345e651c9,0,0,3,0,0,54,24,17,8976,2417,4260,1436,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Pseudomonadales; f__Pseudomonadaceae; g__Pseudomonas; s__
+5f41737f9981b163fb9c33b683ffd5e4,0,0,0,0,60,0,0,0,6831,1849,3415,1195,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Pseudomonadales; f__Pseudomonadaceae; g__Pseudomonas; s__
+0e9cfa9d76a61a5a4208f07e0affb1f5,757,2216,863,0,0,0,4671,2770,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Enterobacterales; f__Morganellaceae; g__Arsenophonus; s__
+8736892c1e99592b9aed0f059ab97e28,798,2150,850,0,0,0,4298,2806,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Enterobacterales; f__Morganellaceae; g__Arsenophonus; s__
+140fcba45860d9ce8a8e65501d966a4c,807,2110,761,0,0,0,4325,2782,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Enterobacterales; f__Morganellaceae; g__Arsenophonus; s__
+e7e12b6a6501dd47a7937668962c1a51,728,2018,813,0,0,0,4309,2781,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Enterobacterales; f__Morganellaceae; g__Arsenophonus; s__
+feff7019376a8e089d6ab68e70a7a535,664,1763,685,0,0,0,3739,2716,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Enterobacterales; f__Morganellaceae; g__Arsenophonus; s__
+aaee6e998720f18293ff2d79cf38450f,22,0,22,9,664,510,186,172,5355,312,636,655,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales; f__Comamonadaceae
+ce5c2562a73f469ec21ef9a1d0b5ad5e,4,0,5,0,582,352,224,139,2352,283,449,199,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Xanthomonadales; f__Xanthomonadaceae; g__Stenotrophomonas; s__
+3fcf25e8d310cdf6462eb8b88e0dea43,0,0,0,5,256,127,105,84,1247,124,205,124,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Xanthomonadales; f__Xanthomonadaceae; g__Stenotrophomonas; s__
+89a0185b09c5a440f0b77f5cfde5e3dc,0,0,0,0,0,0,0,0,1957,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales; f__Oxalobacteraceae; g__Herbaspirillum; s__
+ce2baec1ca1132d5a45c9604974a02ea,16,7,19,17,157,102,42,55,404,109,184,115,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales; f__Comamonadaceae; g__Variovorax; s__
+104888f0463aa0ea9cc0af74c8632b12,0,0,0,0,0,0,0,0,0,0,0,416,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales; f__Oxalobacteraceae; g__Herbaspirillum; s__
+6b478ea37b19110bb5aa69a0af5709e5,0,0,0,0,23,25,0,16,192,9,22,21,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rhizobiales; f__Beijerinckiaceae; g__Bosea; s__
+f95b66dc17634168a008fe8c5043846b,0,0,0,0,0,0,0,0,130,21,52,40,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rhizobiales; f__Rhizobiaceae
+6d2a2f027fd1dfa5348efcd2974e880f,0,0,0,0,0,0,0,0,99,36,44,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales; f__Comamonadaceae
+ac7803c8ce0c6c4fd3113b816cca018f,0,0,0,0,0,0,0,0,86,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rhizobiales; f__Beijerinckiaceae; g__Bosea; s__
+dab6f1e70d7c74a6a95adc447e734e7c,0,0,0,0,0,0,0,0,27,21,19,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rhizobiales; f__Beijerinckiaceae; g__Methylobacterium-Methylorubrum; s__
+50be70bdfb77472d55195fc3f9255fab,0,0,0,5,9,6,9,0,0,9,22,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Pseudomonadales; f__Halomonadaceae; g__Halomonas; s__
+13b1eda47a2b93d1d45e7bb10dd412b1,0,0,0,0,0,0,0,0,0,12,22,19,d__Bacteria; p__Actinobacteriota; c__Actinobacteria; o__Corynebacteriales; f__Nocardiaceae; g__Rhodococcus; s__
+29406656f965e28ac2c81d863ef5fd1e,0,0,0,0,21,4,0,0,18,0,9,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rhizobiales; f__Xanthobacteraceae
+7db4d6a1b983068f9ad31b03daa6f782,0,0,0,0,0,50,0,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rickettsiales; f__Rickettsiaceae; g__Rickettsia; s__
+44035842cc31268fb459c6d36c623687,43,0,0,0,0,0,0,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rickettsiales; f__Rickettsiaceae; g__Rickettsia; s__
+1f7786d7ac9caf545d2656a21be583a2,0,0,0,0,0,0,42,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rickettsiales; f__Rickettsiaceae; g__Rickettsia; s__
+94bc1afc6ecb17e1a65f127665d7b8de,0,0,0,0,0,0,0,0,0,0,0,40,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Enterobacterales
+ad4987e477b202e92f665be73efbdbd8,0,0,38,0,0,0,0,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rickettsiales; f__Rickettsiaceae; g__Rickettsia; s__
+58d59d239ea977a170d10d071f2a3a7d,0,0,0,0,0,0,0,0,0,0,0,34,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rickettsiales; f__Rickettsiaceae; g__Rickettsia; s__
+6156130b08ef41a9038a2121444ca507,0,0,0,0,0,0,0,0,33,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae; g__Sphingomonas; s__
+c2f9e691dfc56560a5955bab61fc935a,0,0,0,0,0,0,0,0,30,0,0,0,d__Bacteria; p__Actinobacteriota; c__Actinobacteria; o__Streptomycetales; f__Streptomycetaceae; g__Streptomyces; s__
+f31cea3ad33e84189f1bf4eba9c375eb,0,0,0,0,0,0,0,0,0,0,17,13,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae; g__Sphingomonas; s__
+b6f016b6e6582dd463d812705688935a,0,0,0,0,12,4,0,0,0,0,0,13,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rhizobiales; f__Beijerinckiaceae; g__Methylobacterium-Methylorubrum; s__
+664a78a6b727eea5a8741c8cd390cfaf,0,0,0,0,0,0,0,22,0,0,0,0,d__Bacteria; p__Chloroflexi; c__Chloroflexia; o__Kallotenuales; f__AKIW781; g__AKIW781; s__
+434ddf8dde0385942b5036edf57d26d3,0,0,0,0,0,0,0,0,22,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rickettsiales; f__Rickettsiaceae; g__Rickettsia; s__
+1f61adef485d6d8a85bcff659e51df54,0,0,0,0,0,0,0,0,0,0,0,22,d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Sphingobacteriales; f__Sphingobacteriaceae; g__Pedobacter; s__
+bd2ed96aa329a467ad20e27b9e7fcde4,0,0,5,0,0,0,0,0,0,0,0,14,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales; f__Burkholderiaceae; g__Pandoraea; s__
+47c3a5c64069e60aac79cfb423d9889c,0,0,0,0,0,0,0,0,19,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae
+2015b66fcfc730edf62993808e7b28a6,0,0,0,0,18,0,0,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales; f__Comamonadaceae; g__Aquabacterium; s__
+bb942e7f490ec32bf74c0de6e5ff1b46,0,0,0,0,0,5,0,0,0,4,0,7,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales; f__Comamonadaceae; g__Tepidimonas; s__
+35e618b4ec18ab805ff748fc21f2aaa3,0,0,0,0,0,0,0,0,0,0,0,16,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Enterobacterales
+dbb69ebb27dffe488a32e33a0c267f83,0,0,0,0,0,14,0,0,0,0,0,0,d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Flavobacteriales; f__Weeksellaceae; g__Cloacibacterium; s__
+97442a749ccea4d8591608f4a26266c2,0,0,0,0,0,0,0,12,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae
+82b75c11978c49370ac181e7b5c21e94,0,0,0,0,0,9,0,0,0,0,0,0,d__Bacteria; p__Actinobacteriota; c__Actinobacteria; o__Corynebacteriales; f__Corynebacteriaceae; g__Corynebacterium; s__
+f01ade81a1d683bf28bf558fcc5b8c10,0,0,0,0,0,0,0,0,0,0,6,3,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rhizobiales; f__Beijerinckiaceae; g__Methylobacterium-Methylorubrum; s__
+677dc76a82421bb9c2f22f0c3f870bb0,0,0,0,0,0,0,8,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Enterobacterales; f__Morganellaceae; g__Arsenophonus; s__
+51ca6d0b091bf4d51147a43d5333e21a,0,0,0,0,0,7,0,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rhizobiales; f__Rhizobiaceae
+9771ba99fa816ed0e18b3eea25e42236,0,0,0,0,0,0,7,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae; g__Sphingomonas; s__
+50b3676528a9af5946fcc65b8397f0c0,0,0,0,0,0,0,0,7,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae
+c3b0a219e5b449d15afb47d4e5725f1b,0,0,0,0,0,0,0,0,7,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Enterobacterales
+770fdc7d9dbcf34795719e72c3fb1883,0,0,0,0,0,6,0,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales; f__Comamonadaceae; g__Aquabacterium; s__
+6e7604ec6f61c2fee0d97a8d8b3d057d,0,0,0,0,0,0,0,0,0,0,0,6,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rhizobiales; f__Xanthobacteraceae
+ca0aaa5a76f19c5b02a0a4c381cc6a45,5,0,0,0,0,0,0,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rickettsiales; f__Anaplasmataceae; g__Wolbachia; s__
+f935f30171041e0d0dbbcda03efc3e2b,0,0,0,0,5,0,0,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales; f__Comamonadaceae
+73b271caaf25f852c5a6e53a2448adf6,0,0,0,0,5,0,0,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales; f__Comamonadaceae; g__Pelomonas; s__
+2cbc9c49499019bb868463bc51906159,0,4,0,0,0,0,0,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Pseudomonadales; f__Moraxellaceae; g__Acinetobacter; s__
+e4bb06ed5943abeb94ffc8e25435fb72,0,0,0,0,0,4,0,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rhizobiales; f__Pleomorphomonadaceae; g__Pleomorphomonas; s__
+9d7b8090b82b4b5b44e4a90662151d35,0,0,0,0,0,0,0,0,0,0,0,4,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rickettsiales; f__Mitochondria; g__Mitochondria; s__
+a98c14a84b3343ffc534216ba57d9c95,0,0,3,0,0,0,0,0,0,0,0,0,d__Bacteria; p__Actinobacteriota; c__Actinobacteria; o__Corynebacteriales; f__Corynebacteriaceae; g__Corynebacterium; s__
+c004af16c0a4976e5a8fd7bdfe4e06db,0,0,3,0,0,0,0,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales; f__Oxalobacteraceae; g__Herbaspirillum; s__
+e289dc255252d927197ef63904a7271a,0,0,0,0,0,3,0,0,0,0,0,0,d__Bacteria; p__Actinobacteriota; c__Actinobacteria; o__Corynebacteriales; f__Corynebacteriaceae; g__Lawsonella; s__
+e9ab2e1d89fdae4700c6740323ae0d91,0,0,0,0,0,0,3,0,0,0,0,0,d__Bacteria; p__Actinobacteriota; c__Thermoleophilia; o__Solirubrobacterales; f__Solirubrobacteraceae; g__Patulibacter; s__
+b1df69c705c54630b8864dd50b7434bc,0,0,0,0,0,0,0,3,0,0,0,0,d__Bacteria; p__Deinococcota; c__Deinococci; o__Deinococcales; f__Trueperaceae; g__Truepera; s__
+470a2bb5ef75942f96cf4ea2456e5ac3,0,0,0,0,0,0,0,3,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae
+620ae5e9f4a7edfa813fec3fc787c343,0,0,0,0,0,0,0,3,0,0,0,0,d__Bacteria; p__Cyanobacteria; c__Cyanobacteriia; o__Leptolyngbyales; f__Leptolyngbyaceae
+284bab9051ca44a192f72197133918a6,0,0,0,0,0,0,0,0,3,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Xanthomonadales; f__Xanthomonadaceae; g__Stenotrophomonas; s__
+24bc0d387f6d982e7602d3b5e3e6c475,2,0,0,0,0,0,0,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales; f__Burkholderiaceae; g__Burkholderia-Caballeronia-Paraburkholderia; s__
+ea3f050324a2bf7fa578617a12d20880,2,0,0,0,0,0,0,0,0,0,0,0,d__Bacteria; p__Firmicutes; c__Bacilli; o__Bacillales; f__Bacillaceae; g__Bacillus; s__
+f5efaab4944dca6092be8006004d7397,0,0,0,0,0,2,0,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Enterobacterales; f__Enterobacteriaceae
+c2c8ed34721006d5771beb11c1f52c4e,0,0,0,0,0,0,2,0,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Enterobacterales; f__Morganellaceae; g__Arsenophonus; s__
+ecf4ea4c44ba06ec290dac2a536e4535,0,0,0,0,0,0,0,2,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Acetobacterales; f__Acetobacteraceae
+9e1de1560ec404cf6704bfdf82c7f5f4,0,0,0,0,0,0,0,2,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Gammaproteobacteria; o__Burkholderiales; f__Oxalobacteraceae; g__Undibacterium; s__
+05f69137d05fd8db2c763c62ab548de0,0,0,0,0,0,0,0,2,0,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rhizobiales; f__Xanthobacteraceae; g__Bradyrhizobium; s__
+91b60002cf5e19697519b60722b03125,0,0,0,0,0,0,0,0,2,0,0,0,d__Bacteria; p__Proteobacteria; c__Alphaproteobacteria; o__Rickettsiales; f__Rickettsiaceae; g__Rickettsia; s__
+95595a8e5962ef69862b877b403c5943,0,0,0,0,0,0,0,0,0,2,0,0,d__Bacteria; p__Firmicutes; c__Bacilli; o__Staphylococcales; f__Staphylococcaceae; g__Staphylococcus; s__
