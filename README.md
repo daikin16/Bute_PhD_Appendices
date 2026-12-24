@@ -1,5 +1,5 @@
 # Bute_PhD_Appendices
-Appendices for Chapter 3 of the PhD thesis of T. F. Bute (Rhodes University): gut bacterial community and predicted functional potential of Megamelus scutellaris in field (Middle Lake, Civic Dam) and mass-reared (Waainek) populations. Files correspond to Appendices 3.2 - 3.7.
+Appendices for Chapters 3 and 4 of the PhD thesis of T. F. Bute (Rhodes University). Chapter 3 covers the gut bacterial community and predicted functional potential of Megamelus scutellaris in field (Middle Lake, Civic Dam) and mass-reared (Waainek) populations (Appendices 3.1 - 3.7). Chapter 4 covers the gut bacterial community and predicted functional potential of Neochetina weevils after 14 d of dietary exposure to Cr, Ni and Pb, alone and in combination (Appendices 4.1 - 4.3).
 ## Appendix 3.1 (Appendix_3.1_Read_counts.docx)
 Per-sample sequencing read counts at each processing stage.
 
@@ -20,3 +20,17 @@ Contribution of each genus (33 genera and unclassified taxa) to each of the 382 
 
 ## Appendix 3.7 (Appendix_3.7_Rickettsia_contributions.xlsx)
 Contribution of Rickettsia to the 29 predicted pathways to which it contributed, in each of the 12 replicate pools (348 rows).
+
+## Chapter 4: Neochetina weevils
+
+## Appendix 4.1 (Appendix_4.1_Genus_contributions_Neochetina.csv)
+
+Predicted contribution of every genus to each of the 432 MetaCyc pathways in each of the 60 Neochetina pools, from PICRUSt2 stratified output. Columns: sample, function_id (MetaCyc pathway), taxon_label (genus; Unclassified = ASVs without a genus assignment), contribution (taxon_function_abun summed per genus), total (total contribution to that pathway in that pool), percent (contribution / total x 100), contribution_basis, Treatment_group, description (pathway name; NA where none was returned).
+
+## Appendix 4.2 (Appendix_4.2_Spiroplasma_contributions_Neochetina.xlsx)
+
+Predicted contribution of Spiroplasma to the 25 MetaCyc pathways to which it contributed. Sheets: README, Pathway_summary, By_treatment (mean and SD of per-pool percent by treatment group) and By_pool. PWY-8178, PWY-7791, PWY-7851 and PWY-8187 have no pathway name (NA).
+
+## Appendix 4.3 (Appendix_4.3_NSTI_Neochetina.docx)
+
+Nearest sequenced taxon index (NSTI) of the Neochetina gut microbiota. Table 4.3a gives weighted NSTI for each pool by treatment group. Table 4.3b gives per-ASV NSTI by taxon.
