@@ -21,16 +21,16 @@ Contribution of each genus (33 genera and unclassified taxa) to each of the 382 
 ## Appendix 3.7 (Appendix_3.7_Rickettsia_contributions.xlsx)
 Contribution of Rickettsia to the 29 predicted pathways to which it contributed, in each of the 12 replicate pools (348 rows).
 
-## Chapter 4: Neochetina weevils
+## Chapter 4
 
-## Appendix 4.1 (Appendix_4.1_Genus_contributions_Neochetina.csv)
+### Appendix 4.1 (Appendix_4.1_Morganellaceae_BLAST_Neochetina.docx)
+BLAST check of the ASVs classified as Morganellaceae in the Neochetina gut microbiota. Table 4.1 gives, for each of the 26 ASVs labelled endosymbionts within Morganellaceae by the SILVA classifier, the NSTI, the nearest PICRUSt2 reference genome and the best hit from a BLAST search of the NCBI 16S ribosomal RNA reference sequences (megablast, accessed 25 December 2026).
 
+### Appendix 4.2 (Appendix_4.2_NSTI_Neochetina.docx)
+Nearest sequenced taxon index (NSTI) of the Neochetina gut microbiota. Table 4.2a gives weighted NSTI for each pool by treatment group. Table 4.2b gives per-ASV NSTI by taxon.
+
+### Appendix 4.3 (Appendix_4.3_Genus_contributions_Neochetina.csv)
 Predicted contribution of every genus to each of the 432 MetaCyc pathways in each of the 60 Neochetina pools, from PICRUSt2 stratified output. Columns: sample, function_id (MetaCyc pathway), taxon_label (genus; Unclassified = ASVs without a genus assignment), contribution (taxon_function_abun summed per genus), total (total contribution to that pathway in that pool), percent (contribution / total x 100), contribution_basis, Treatment_group, description (pathway name; NA where none was returned).
 
-## Appendix 4.2 (Appendix_4.2_Spiroplasma_contributions_Neochetina.xlsx)
-
+### Appendix 4.4 (Appendix_4.4_Spiroplasma_contributions_Neochetina.xlsx)
 Predicted contribution of Spiroplasma to the 25 MetaCyc pathways to which it contributed. Sheets: README, Pathway_summary, By_treatment (mean and SD of per-pool percent by treatment group) and By_pool. PWY-8178, PWY-7791, PWY-7851 and PWY-8187 have no pathway name (NA).
-
-## Appendix 4.3 (Appendix_4.3_NSTI_Neochetina.docx)
-
-Nearest sequenced taxon index (NSTI) of the Neochetina gut microbiota. Table 4.3a gives weighted NSTI for each pool by treatment group. Table 4.3b gives per-ASV NSTI by taxon.
